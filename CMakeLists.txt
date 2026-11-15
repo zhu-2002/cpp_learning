@@ -87,3 +87,10 @@ add_executable(lesson15
         15-Class&Object/circle.h
         15-Class&Object/circle.cpp
 )
+
+# 16 - const与不可变对象
+add_executable(lesson16
+        "16-Const/main.cpp"
+        16-Const/cat.cpp
+        16-Const/cat.h
+)
