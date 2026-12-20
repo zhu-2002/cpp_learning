@@ -94,3 +94,10 @@ add_executable(lesson16
         16-Const/cat.cpp
         16-Const/cat.h
 )
+
+# 17 - 构造函数和析构函数.
+add_executable(lesson17
+        "17-Constructor&Destructor/main.cpp"
+        17-Constructor&Destructor/product.cpp
+        17-Constructor&Destructor/product.h
+)
