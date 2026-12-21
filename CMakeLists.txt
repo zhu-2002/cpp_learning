@@ -101,3 +101,12 @@ add_executable(lesson17
         17-Constructor&Destructor/product.cpp
         17-Constructor&Destructor/product.h
 )
+
+# 18 - 友元函数和友元类.
+add_executable(lesson18
+        18-Friend/main.cpp
+        18-Friend/Cat.cpp
+        18-Friend/Cat.h
+        18-Friend/Master.cpp
+        18-Friend/Master.h
+)
