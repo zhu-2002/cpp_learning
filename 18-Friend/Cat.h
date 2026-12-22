@@ -14,6 +14,7 @@ class Cat
 {
     // 友元函数
     friend void cat_info(const Cat &c) ;
+    friend ostream &operator<<(ostream &out, Cat &c) ;
     // 友元类
     friend class Master ;
 
